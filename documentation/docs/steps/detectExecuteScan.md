@@ -56,7 +56,7 @@ If you have configured your orchestrator to detect pull requests, then the `dete
         detectTokenCredentialsId: 'JenkinsCredentialsIdForBlackDuckToken'
         projectName: 'projectNameInBlackDuckUI'
         version: 'v1.0'
-        githubApiUrl: 'https://github.wdf.sap.corp/api/v3'
+        githubApiUrl: 'https://github.example.com/api/v3'
         githubToken: 'JenkinsCredentialsIdForGithub'
       ...
     ...
