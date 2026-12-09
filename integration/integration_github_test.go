@@ -21,6 +21,7 @@ import (
 )
 
 func TestGitHubIntegrationPiperPublishRelease(t *testing.T) {
+	t.Skip("Disabled: GitHub token lacks permissions to piper-test/piper-integration")
 	// t.Parallel()
 	token := os.Getenv("PIPER_INTEGRATION_GITHUB_TOKEN")
 	if len(token) == 0 {
@@ -110,6 +111,7 @@ func TestGitHubIntegrationPiperPublishRelease(t *testing.T) {
 }
 
 func TestGitHubIntegrationFetchCommitStatistics(t *testing.T) {
+	t.Skip("Disabled: GitHub token lacks permissions to piper-test/piper-integration")
 	// t.Parallel()
 	// prepare
 	token := os.Getenv("PIPER_INTEGRATION_GITHUB_TOKEN")
