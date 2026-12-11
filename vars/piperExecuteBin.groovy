@@ -42,6 +42,7 @@ void call(Map parameters = [:], String stepName, String metadataFile, List crede
             causing checks for an empty token in the Go application to fail.
             */
             "PIPER_systemTrustToken=${env.PIPER_systemTrustToken ?: ''}",
+            "PIPER_vaultToken=${env.PIPER_vaultToken ?: ''}",
             //ToDo: check if parameters make it into docker image on JaaS
         ]) {
             String defaultConfigArgs = getCustomDefaultConfigsArg()
