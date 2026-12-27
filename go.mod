@@ -15,7 +15,7 @@ require (
 	github.com/antchfx/htmlquery v1.3.6
 	github.com/aws/aws-sdk-go-v2/config v1.33.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.110.0
-	github.com/bmatcuk/doublestar/v4 v4.10.0
+	github.com/bmatcuk/doublestar/v4 v4.10.9
 	github.com/bndr/gojenkins v1.2.0
 	github.com/buildpacks/lifecycle v0.21.18
 	github.com/cdevents/sdk-go v0.5.1
